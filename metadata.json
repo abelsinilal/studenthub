@@ -1,0 +1,6 @@
+{
+  "name": "StudentHub — Student Registration & Management System",
+  "description": "A modern student registration, directory, and academic records management dashboard built with React and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
